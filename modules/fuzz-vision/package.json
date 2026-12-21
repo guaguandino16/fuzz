@@ -1,0 +1,7 @@
+{
+  "name": "fuzz-vision",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reconocimiento de instrumentos en el teléfono (Apple Vision): texto impreso y tipo de objeto.",
+  "main": "index.ts"
+}

@@ -39,3 +39,20 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# secretos del servidor
+server/.env
+
+# secretos (claves de Mercado Pago, Claude, etc.): nunca al repositorio
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+# datos locales del servidor (publicaciones y cobros)
+server/data/
+
+# builds locales de Xcode
+ios/build/
+ios/build-*/

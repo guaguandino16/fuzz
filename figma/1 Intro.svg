@@ -1,0 +1,16 @@
+<svg width="402" height="874" viewBox="0 0 402 874" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect id="Fondo" x="0" y="0" width="402" height="874" rx="0" fill="#0B0B0A"/>
+<ellipse id="Luz lima" cx="201" cy="437" rx="210" ry="210" fill="url(#rad1)"/>
+<rect id="Línea" x="0" y="436.5" width="402" height="1" fill="url(#lin2)"/>
+<g id="Logo">
+<rect id="Disco" x="69.2" y="385" width="104" height="104" rx="52" fill="#D7FF3A"/>
+<g id="Corte" clip-path="url(#disco)"><path id="Onda" d="M58.80 437.00L60.53 425.72L62.26 420.47L64.00 418.87L65.73 418.44L67.46 418.32L69.20 418.29L70.93 418.28L72.66 418.28L74.40 418.28L76.13 418.28L77.86 418.28L79.60 418.28L81.33 418.28L83.06 418.28L84.80 418.28L86.53 418.28L88.26 418.28L90.00 418.28L91.73 418.28L93.46 418.28L95.20 418.28L96.93 418.28L98.66 418.28L100.40 418.28L102.13 418.28L103.86 418.28L105.60 418.28L107.33 418.28L109.06 418.28L110.80 418.29L112.53 418.32L114.26 418.44L116.00 418.87L117.73 420.47L119.46 425.72L121.20 437.00L122.93 448.28L124.66 453.53L126.40 455.13L128.13 455.56L129.86 455.68L131.60 455.71L133.33 455.72L135.06 455.72L136.80 455.72L138.53 455.72L140.26 455.72L142.00 455.72L143.73 455.72L145.46 455.72L147.20 455.72L148.93 455.72L150.66 455.72L152.40 455.72L154.13 455.72L155.86 455.72L157.60 455.72L159.33 455.72L161.06 455.72L162.80 455.72L164.53 455.72L166.26 455.72L168.00 455.72L169.73 455.72L171.46 455.72L173.20 455.71L174.93 455.68L176.66 455.56L178.40 455.13L180.13 453.53L181.86 448.28L183.60 437.00" stroke="#0B0B0A" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text id="FUZZ" fill="#F2F0EA" xml:space="preserve" style="white-space: pre" font-family="Geist" font-size="60" font-weight="700" letter-spacing="-0.045em"><tspan x="191.2" y="458.3">FUZZ</tspan></text>
+</g>
+<text id="Instrumentos usados, con precio claro" fill="#F2F0EA" fill-opacity="0.6" xml:space="preserve" style="white-space: pre" font-family="Geist" font-size="14" font-weight="400" letter-spacing="0em"><tspan x="79.55" y="529">Instrumentos usados, con precio claro</tspan></text>
+<defs>
+<radialGradient id="rad1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(201 437) scale(210 210)"><stop offset="0" stop-color="#D7FF3A" stop-opacity="0.2"/><stop offset="0.45" stop-color="#D7FF3A" stop-opacity="0.11"/><stop offset="0.75" stop-color="#D7FF3A" stop-opacity="0.032"/><stop offset="1" stop-color="#D7FF3A" stop-opacity="0"/></radialGradient>
+<linearGradient id="lin2" x1="0" y1="437" x2="402" y2="437" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#D7FF3A" stop-opacity="0"/><stop offset="0.5" stop-color="#D7FF3A" stop-opacity="0.55"/><stop offset="1" stop-color="#D7FF3A" stop-opacity="0"/></linearGradient>
+<clipPath id="disco"><circle cx="121.2" cy="437" r="52"/></clipPath>
+</defs>
+</svg>
