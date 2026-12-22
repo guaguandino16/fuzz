@@ -273,7 +273,7 @@ function BalanceMeter({ ratio, giveValue, cash, target }: { ratio: number; giveV
     ratio >= 0.97
       ? { t: 'Muy probable que acepten', c: colors.like, i: 'emoticon-happy-outline' as const }
       : ratio >= 0.78
-        ? { t: 'Puede haber contraoferta', c: colors.accent, i: 'emoticon-neutral-outline' as const }
+        ? { t: 'Puede haber contraoferta', c: colors.accentText, i: 'emoticon-neutral-outline' as const }
         : { t: 'Difícil que acepten', c: colors.pass, i: 'emoticon-sad-outline' as const };
   return (
     <View style={styles.meter}>

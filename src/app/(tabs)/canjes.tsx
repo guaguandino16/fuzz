@@ -15,13 +15,14 @@ import type { Offer } from '../../lib/types';
 
 type Tab = 'chats' | 'favoritos' | 'ofertas';
 
-const STATUS_COLOR: Record<Offer['status'], string> = {
+// themed: los colores se recalculan al cambiar entre claro y oscuro
+const STATUS_COLOR = themed<Record<Offer['status'], string>>(() => ({
   pendiente: colors.muted,
   aceptada: colors.like,
   rechazada: colors.pass,
-  contraoferta: colors.accent,
+  contraoferta: colors.accentText,
   completada: colors.like,
-};
+}));
 const STATUS_LABEL: Record<Offer['status'], string> = {
   pendiente: 'Esperando respuesta',
   aceptada: 'Aceptada · coordina la entrega',

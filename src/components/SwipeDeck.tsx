@@ -281,7 +281,7 @@ const SwipeCard = memo(
                   icon={affordable ? 'check-circle' : 'scale-balance'}
                   label={affordable ? 'Te alcanza' : `Te faltan ${ars(missing)}`}
                   color={affordable ? colors.ink : '#F2F0EA'}
-                  bg={affordable ? colors.like : 'rgba(11,11,10,0.62)'}
+                  bg={affordable ? colors.accent : 'rgba(11,11,10,0.62)'}
                 />
               )}
             </View>

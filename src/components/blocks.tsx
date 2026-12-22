@@ -46,7 +46,7 @@ export function ListingTile({
         <View style={[styles.tileArt, { height: width * 1.18 }]}>
           <InstrumentArt category={item.category} brand={item.brand} photo={item.photos[0]} cutout={item.cutout} hue={item.hue} glyphSize={width * 0.52} />
           <View style={styles.tileTags}>
-            {affordable && item.status !== 'reservado' && <Tag label="Te alcanza" icon="check-circle" color={colors.ink} bg={colors.like} />}
+            {affordable && item.status !== 'reservado' && <Tag label="Te alcanza" icon="check-circle" color={colors.ink} bg={colors.accent} />}
             {item.status === 'reservado' && <Tag label="Reservado" icon="clock-outline" color="#F2F0EA" bg="rgba(11,11,10,0.72)" />}
             {!!item.boostRate && item.status === 'activo' && <Tag label="Destacado" icon="arrow-up-bold" color={colors.ink} bg={colors.accent} />}
           </View>
@@ -95,7 +95,7 @@ export function ValueRange({ valuation, price, style }: { valuation: Valuation; 
     price === undefined
       ? null
       : price < valuation.low
-        ? { label: 'Oportunidad', color: colors.accent, icon: 'fire' as const }
+        ? { label: 'Oportunidad', color: colors.accentText, icon: 'fire' as const }
         : price > valuation.high
           ? { label: 'Por encima del mercado', color: colors.pass, icon: 'trending-up' as const }
           : { label: 'Precio justo', color: colors.info, icon: 'check-circle-outline' as const };
@@ -157,7 +157,7 @@ export function FactorList({ valuation, animate = true }: { valuation: Valuation
           <T v="small" color={colors.textDim} style={{ flex: 1 }}>
             {f.label}
           </T>
-          <T v="small" color={f.pct >= 0 ? colors.accent : colors.pass} style={{ fontFamily: fonts.monoMed }}>
+          <T v="small" color={f.pct >= 0 ? colors.accentText : colors.pass} style={{ fontFamily: fonts.monoMed }}>
             {pct(f.pct)}
           </T>
         </Animated.View>

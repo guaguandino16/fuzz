@@ -221,13 +221,15 @@ function Bubble({ m, offer, onCelebrate }: { m: Message; offer?: Offer; onCelebr
   );
 }
 
-const STATUS: Record<Offer['status'], { label: string; color: string; icon: React.ComponentProps<typeof MaterialCommunityIcons>['name'] }> = {
+type StatusMeta = { label: string; color: string; icon: React.ComponentProps<typeof MaterialCommunityIcons>['name'] };
+// themed: los colores se recalculan al cambiar entre claro y oscuro
+const STATUS = themed<Record<Offer['status'], StatusMeta>>(() => ({
   pendiente: { label: 'Esperando respuesta', color: colors.muted, icon: 'clock-outline' },
   aceptada: { label: 'Aceptada', color: colors.like, icon: 'check-circle' },
   rechazada: { label: 'Rechazada', color: colors.pass, icon: 'close-circle' },
-  contraoferta: { label: 'Contraoferta', color: colors.accent, icon: 'swap-horizontal' },
+  contraoferta: { label: 'Contraoferta', color: colors.accentText, icon: 'swap-horizontal' },
   completada: { label: 'Completada', color: colors.like, icon: 'handshake' },
-};
+}));
 
 function OfferCard({ m, offer, onCelebrate }: { m: Message; offer: Offer; onCelebrate: () => void }) {
   useCurrency();
